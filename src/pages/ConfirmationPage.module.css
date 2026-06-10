@@ -1,0 +1,120 @@
+.page { padding: 100px 0 80px; }
+
+.center {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner {
+  width: 36px; height: 36px;
+  border: 3px solid var(--border);
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.card {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+  animation: fadeUp 0.5s ease both;
+}
+
+.icon { font-size: 56px; margin-bottom: 16px; }
+
+.title {
+  font-family: var(--font-display);
+  font-size: 42px;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+
+.subtitle { color: var(--text2); margin-bottom: 12px; }
+
+.bookingId {
+  font-family: monospace;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gold);
+  background: rgba(232,184,75,0.1);
+  border: 1px solid rgba(232,184,75,0.3);
+  display: inline-block;
+  padding: 8px 24px;
+  border-radius: 8px;
+  letter-spacing: 0.08em;
+  margin-bottom: 36px;
+}
+
+.ticket {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  text-align: left;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.ticketLeft { padding: 0; }
+
+.poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ticketRight {
+  padding: 28px;
+  border-left: 1px dashed var(--border);
+}
+
+.ticketRight h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 0.04em;
+  margin-bottom: 20px;
+}
+
+.details { display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px; }
+
+.details div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.details span { color: var(--text2); }
+.details strong { font-weight: 500; }
+
+.total {
+  font-size: 15px;
+  color: var(--text2);
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.total span { color: var(--gold); font-size: 20px; font-weight: 700; margin-left: 8px; }
+
+.note {
+  color: var(--text2);
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.note strong { color: var(--text); }
+
+.actions { display: flex; gap: 12px; justify-content: center; }
+
+@media (max-width: 600px) {
+  .ticket { grid-template-columns: 1fr; }
+  .ticketLeft { height: 200px; }
+  .ticketRight { border-left: none; border-top: 1px dashed var(--border); }
+}
